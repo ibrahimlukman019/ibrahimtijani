@@ -1,0 +1,19 @@
+# robots.txt for Ibrahim Tijani Lukman Portfolio
+User-agent: *
+Allow: /
+
+# Sitemap location (UPDATE WITH YOUR ACTUAL DOMAIN)
+Sitemap: https://yourwebsite.com/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 10
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /

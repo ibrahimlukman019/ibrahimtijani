@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+=================================================
+COPY THESE SEO HEADERS TO YOUR gallery.html
+=================================================
+
+Replace the <head> section (lines 3-11) with this:
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery of Works - 34 Projects | Ibrahim Tijani Lukman</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Browse 34 professional design projects by Ibrahim Tijani Lukman including logos, brand identities, motion graphics, event flyers, and more. Ghana-based graphic designer portfolio.">
+    <meta name="keywords" content="design portfolio, graphic design gallery, logo portfolio, brand identity portfolio, motion graphics portfolio, Ghana designer, design projects">
+    <meta name="author" content="Ibrahim Tijani Lukman">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Gallery of Works | Ibrahim Tijani Lukman">
+    <meta property="og:description" content="34 professional design projects showcasing brand identity, motion graphics, and visual design work.">
+    <meta property="og:image" content="Images/Le-Fiesta/Logo.png">
+    <meta property="og:url" content="https://yourwebsite.com/gallery.html">
+    <meta property="og:type" content="website">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gallery of Works | Ibrahim Tijani Lukman">
+    <meta name="twitter:description" content="34 professional design projects portfolio">
+    <meta name="twitter:image" content="Images/Le-Fiesta/Logo.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="gallery-style.css">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourwebsite.com/gallery.html">
+</head>
+
+=================================================
+ALSO ADD lazy loading="lazy" to ALL images in gallery
+=================================================
+
+Change this:
+    <img src="Images/..." alt="...">
+
+To this:
+    <img src="Images/..." alt="..." loading="lazy">
+
+This makes your site load MUCH faster!
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="index.html" class="nav-logo">itl.</a>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#contact">Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Gallery Header -->
+    <section class="gallery-header">
+        <div class="container">
+            <h1 class="gallery-title">Gallery of <span class="gradient-text">Works</span></h1>
+            <p class="gallery-subtitle">34 projects showcasing my design expertise</p>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Work (34)</button>
+                <button class="filter-btn" data-filter="branding">Branding (27)</button>
+                <button class="filter-btn" data-filter="motion">Motion Graphics (3)</button>
+                <button class="filter-btn" data-filter="social">Social Media (1)</button>
+                <button class="filter-btn" data-filter="print">Print Design (7)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid" id="galleryGrid">
+                
+                <!-- ========== LOGOS (7) ========== -->
+                
+                <!-- Logo 1 - Le Fiesta -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1Le-Fiesta.png" alt="Le Fiesta Logo">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="logo1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Le Fiesta Food Logo</h3>
+                            <p class="card-category">Logo Design</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo 2 - Afina -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1Afina.png" alt="Afina Logo">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="logo2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Afina Logo</h3>
+                            <p class="card-category">Logo Design</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo 3 - GoTaxi -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1GoTaxi-Png-1.png" alt="GoTaxi Logo">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="logo3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>GoTaxi Logo</h3>
+                            <p class="card-category">Logo Design</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo 4 - Plotty -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1Plotty.png" alt="Plotty Logo">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="logo4">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Plotty Logo</h3>
+                            <p class="card-category">Logo Design</p>
+                            <span class="card-year">2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo 5 - Sisma -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1Sisma.png" alt="Sisma Logo">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="logo5">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Sisma Logo</h3>
+                            <p class="card-category">Logo Design</p>
+                            <span class="card-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo Shola -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1Shola.png" alt="Shola Logo">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="logo6">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Shola International Logo</h3>
+                            <p class="card-category">Logo Design</p>
+                            <span class="card-year">2022</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logo 7 - Waakye Wura -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1Waakye-Wura.png" alt="Waakye Wura Logo">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="logo7">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Waakye Wura Logo</h3>
+                            <p class="card-category">Logo Design</p>
+                            <span class="card-year">2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== EVENT FLYERS (7) ========== -->
+                
+                <!-- Flyer 1 - Church -->
+                <div class="gallery-item" data-category="print">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1church-flyer.png" alt="Church Event Flyer">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="flyer1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Church Event Flyer</h3>
+                            <p class="card-category">Event Flyer</p>
+                            <span class="card-year">2022</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flyer 2 -->
+                <div class="gallery-item" data-category="print">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/1Flyer-1.png" alt="Promotional Flyer">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="flyer2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Promotional Event Flyer</h3>
+                            <p class="card-category">Event Flyer</p>
+                            <span class="card-year">2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flyer 3-7: ADD YOUR IMAGES HERE -->
+                <div class="gallery-item" data-category="print">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Flyer 3.jpeg" alt="Flyer 3">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="flyer3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Promotional Event Flyer</h3>
+                            <p class="card-category">Event Flyer</p>
+                            <span class="card-year">2022</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="print">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/We're-Live.png" alt="We're-Live">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="flyer4">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>App Launch Event</h3>
+                            <p class="card-category">Event Flyer</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="print">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Dheeya.png" alt="Dheeya">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="flyer5">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Sales</h3>
+                            <p class="card-category">Event Flyer</p>
+                            <span class="card-year">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="print">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Web3.png" alt="Web3">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="flyer6">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Campus Ambassador Campaign</h3>
+                            <p class="card-category">Event Flyer</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="print">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Loaded-Fries.png" alt="Loaded-Fries">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="flyer7">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Promotional Event Flyer</h3>
+                            <p class="card-category">Event Flyer</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== BRAND IDENTITIES (7) ========== -->
+                
+                <!-- Brand 1 - Le Fiesta -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Le-Fiesta-Brand.png" alt="Le Fiesta Brand">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="brand1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Le Fiesta Brand Identity</h3>
+                            <p class="card-category">Brand Identity</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brand 2 - Corporate -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Plotty-Branding.png" alt="Corporate Brand">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="brand2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Plotty Brand Identity</h3>
+                            <p class="card-category">Brand Identity</p>
+                            <span class="card-year">2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brand 3-7: ADD YOUR IMAGES -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/GoTaxi-Branding.png" alt="GoTaxi-Branding">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="brand3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>GoTaxi Brand Identity</h3>
+                            <p class="card-category">Brand Identity</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/HungryBunAll.png" alt="HungryBunAll">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="brand4">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Hungry Bun Identity 4</h3>
+                            <p class="card-category">Brand Identity</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Afina-Brand.png" alt="Afina-Brand">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="brand5">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Afina Identity 5</h3>
+                            <p class="card-category">Brand Identity</p>
+                            <span class="card-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Tanii Branding.jpg" alt="Brand Identity 6">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="brand6">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Identity 6</h3>
+                            <p class="card-category">Visual Identity</p>
+                            <span class="card-year">2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Aidnovate-Branding.png" alt="Brand Identity 7">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="brand7">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Aidnovate Branding Identity </h3>
+                            <p class="card-category">Brand Identity</p>
+                            <span class="card-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== MOTION GRAPHICS (3) ========== -->
+                
+                <!-- Motion 1 - Palm Logo -->
+                <div class="gallery-item" data-category="motion">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Palm Logo.gif" alt="Palm Logo Animation">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="motion1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Palm Logo Animation</h3>
+                            <p class="card-category">Motion Graphics</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Motion 2-3: ADD YOUR GIFS -->
+                <div class="gallery-item" data-category="motion">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Le-Fiesta Motion.gif" alt="Le-Fiesta Motion">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="motion2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Le Fiesta Motion</h3>
+                            <p class="card-category">Motion Graphics</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="motion">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Sweet.gif" alt="Motion Graphics 3">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="motion3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Animation 3</h3>
+                            <p class="card-category">Motion Graphics</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== SOCIAL MEDIA (1) ========== -->
+                
+                <!-- Social 1 - Bitcoin Pizza Day -->
+                <div class="gallery-item" data-category="social">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Bitcoin-Pizza-Day.png" alt="Social Media">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="social1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Social Media Campaign</h3>
+                            <p class="card-category">Social Media</p>
+                            <span class="card-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== BRAND STICKERS (3) ========== -->
+                
+                <!-- Sticker 1 - Plantain -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Plantain.jpg" alt="Brand Sticker 1">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="sticker1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Sticker 1</h3>
+                            <p class="card-category">Sticker Design</p>
+                            <span class="card-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stickers 2-3: ADD YOUR IMAGES -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/yay.jpg" alt="Brand Sticker 2">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="sticker2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Sticker </h3>
+                            <p class="card-category">Sticker Design</p>
+                            <span class="card-year">2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/esto.jpg" alt="Brand Sticker 3">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="sticker3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Sticker 3</h3>
+                            <p class="card-category">Sticker Design</p>
+                            <span class="card-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== ILLUSTRATIONS (3) ========== -->
+                
+                <!-- Illustration 1 - Kin -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Kin.jpg" alt="Illustration 1">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="illustration1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Illustration 1</h3>
+                            <p class="card-category">Illustration</p>
+                            <span class="card-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Illustrations 2-3: ADD YOUR IMAGES -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Kin2.jpg" alt="Illustration 2">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="illustration2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Illustration 2</h3>
+                            <p class="card-category">Illustration</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Kin3.jpg" alt="Illustration 3">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="illustration3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Illustration 3</h3>
+                            <p class="card-category">Illustration</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== MERCHANDISE (3) ========== -->
+                
+                <!-- Merch 1 - Since -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Since.jpg" alt="Merchandise 1">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="merch1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Merchandise Design 1</h3>
+                            <p class="card-category">Merchandise</p>
+                            <span class="card-year">2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Merch 2-3: ADD YOUR IMAGES -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Vital Hand Bag.png" alt="Merchandise 2">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="merch2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Vital Merchandise Design 2</h3>
+                            <p class="card-category">Merchandise</p>
+                            <span class="card-year">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Delight-T-shirt.png" alt="Merchandise 3">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="merch3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Delight Merchandise Design 3</h3>
+                            <p class="card-category">Merchandise</p>
+                            <span class="card-year">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ========== BRAND BADGES (4) ========== -->
+                
+                <!-- Badge 1 - Marie -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Marie.jpg" alt="Brand Badge 1">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="badge1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Tag Design</h3>
+                            <p class="card-category">Badge Design</p>
+                            <span class="card-year">2022</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Badges 2-4: ADD YOUR IMAGES -->
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/Flag.png" alt="Brand Badge 2">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="badge2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Flag Design</h3>
+                            <p class="card-category">Badge Design</p>
+                            <span class="card-year">2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/dds.jpg" alt="Brand Badge 3">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="badge3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Badge </h3>
+                            <p class="card-category">Badge Design</p>
+                            <span class="card-year">2023</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="branding">
+                    <div class="gallery-card">
+                        <div class="card-image">
+                            <img src="Images/soft.jpg" alt="Brand Badge 4">
+                            <div class="card-overlay">
+                                <button class="view-btn" data-project="badge4">View Details</button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3>Brand Badge </h3>
+                            <p class="card-category">Badge Design</p>
+                            <span class="card-year">2021</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <p class="footer-logo">itl.</p>
+                    <p class="footer-text">Crafting visual experiences that drive impact.</p>
+                </div>
+                <div class="footer-right">
+                    <a href="index.html" class="back-home">← Back to Home</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Ibrahim Tijani Lukman. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/233245268020" class="whatsapp-float">
+        <svg width="24" height="24" viewBox="0 0 32 32" fill="white">
+            <path d="M16 0C7.163 0 0 7.163 0 16c0 2.825.74 5.478 2.038 7.788L0 32l8.387-2.193A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.273c-2.448 0-4.746-.659-6.718-1.81l-.481-.29-5.002 1.31 1.336-4.884-.316-.502A13.233 13.233 0 012.727 16c0-7.32 5.953-13.273 13.273-13.273S29.273 8.68 29.273 16 23.32 29.273 16 29.273zm7.29-9.96c-.4-.2-2.368-1.168-2.737-1.302-.369-.133-.637-.2-.905.2-.268.4-1.037 1.302-1.27 1.57-.234.268-.469.3-.869.1-.4-.2-1.688-.622-3.215-1.984-1.188-1.06-1.99-2.368-2.224-2.768-.234-.4-.025-.617.175-.816.18-.179.4-.469.6-.703.2-.234.268-.4.4-.668.133-.268.066-.502-.034-.703-.1-.2-.905-2.18-1.24-2.985-.326-.784-.657-.678-.905-.69-.234-.012-.502-.015-.77-.015-.268 0-.703.1-1.072.502-.369.4-1.407 1.376-1.407 3.355s1.44 3.892 1.64 4.16c.2.268 2.824 4.313 6.843 6.047.956.413 1.702.659 2.283.844.96.304 1.833.261 2.524.158.77-.115 2.368-.968 2.702-1.903.334-.935.334-1.737.234-1.903-.1-.167-.368-.267-.769-.467z"/>
+        </svg>
+    </a>
+
+    <script src="gallery-script.js"></script>
+</body>
+</html>
